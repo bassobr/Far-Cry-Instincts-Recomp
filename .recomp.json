@@ -1,0 +1,19 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Far Cry Instincts",
+  "system": "Xbox",
+  "type": "recomp",
+  "original": { "region": "USA, Europe" },
+  "project": "Far Cry Instincts Recomp",
+  "status": "released",
+  "targets": ["Windows", "Steam Deck"],
+  "toolchain": "fci-recomp (based on SCDA-XBERecomp)",
+  "approach": "Static recompilation of the Xbox executable into native x64 code, built from the player's own copy at first start; HLE of the Xbox kernel, Direct3D 8 and DirectSound on Direct3D 11",
+  "started": "2026-11-02",
+  "maintainers": [{ "name": "bassobr", "link": "https://github.com/bassobr" }],
+  "links": [
+    { "label": "Releases", "url": "https://github.com/bassobr/Far-Cry-Instincts-Recomp/releases" },
+    { "label": "Issues", "url": "https://github.com/bassobr/Far-Cry-Instincts-Recomp/issues" }
+  ],
+  "notes": "All levels playable. 30 to 120 frames/s with frame-rate corrections for the game logic, widescreen (Hor+), field of view, direct mouse look, MSAA, ambient occlusion, HDR10, settings menu, save protection, Steam Deck and ROG Ally X defaults. No game code or data is shipped."
+}
